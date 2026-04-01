@@ -14,7 +14,7 @@ del_btn.addEventListener("click",DelateEmail)
 function EmailQuery(event){
     let email_list = [] //list initialization
     group_list_element.innerHTML="" // to remove previously elements in html tag
-    for(let i=0; i<=10; i++){
+    for(let i=0; i<10; i++){
     fetch("https://flynn.boolean.careers/exercises/api/random/mail")
         .then(response => response.json())
         .then(data => {
